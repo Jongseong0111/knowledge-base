@@ -1,0 +1,23 @@
+{
+  "actions": [
+    { "type": "create", "from": "files/concepts/k8s/zombie-container.md", "to": "concepts/k8s/zombie-container.md" },
+    { "type": "create", "from": "files/concepts/k8s/liveness-probe.md", "to": "concepts/k8s/liveness-probe.md" },
+    { "type": "create", "from": "files/concepts/k8s/readiness-probe.md", "to": "concepts/k8s/readiness-probe.md" },
+    { "type": "create", "from": "files/concepts/k8s/pod-restart-count.md", "to": "concepts/k8s/pod-restart-count.md" },
+    { "type": "create", "from": "files/concepts/k8s/containerd.md", "to": "concepts/k8s/containerd.md" },
+    { "type": "create", "from": "files/concepts/k8s/service-endpoint-exclusion.md", "to": "concepts/k8s/service-endpoint-exclusion.md" },
+    { "type": "create", "from": "files/concepts/k8s/connection-refused-vs-timeout.md", "to": "concepts/k8s/connection-refused-vs-timeout.md" },
+    { "type": "create", "from": "files/concepts/k8s/container-init-process.md", "to": "concepts/k8s/container-init-process.md" },
+    { "type": "create", "from": "files/concepts/k8s/pod-level-monitoring.md", "to": "concepts/k8s/pod-level-monitoring.md" },
+    { "type": "create", "from": "files/concepts/infra/nvidia-driver-gpu-fault.md", "to": "concepts/infra/nvidia-driver-gpu-fault.md" },
+    { "type": "create", "from": "files/concepts/infra/nvidia-smi.md", "to": "concepts/infra/nvidia-smi.md" },
+    { "type": "create", "from": "files/concepts/infra/pcie-link-loss.md", "to": "concepts/infra/pcie-link-loss.md" },
+    { "type": "create", "from": "files/concepts/infra/pid-namespace-files.md", "to": "concepts/infra/pid-namespace-files.md" },
+    { "type": "create", "from": "files/concepts/infra/oom-killer.md", "to": "concepts/infra/oom-killer.md" },
+    { "type": "create", "from": "files/concepts/infra/sigkill-silent-log-pattern.md", "to": "concepts/infra/sigkill-silent-log-pattern.md" },
+    { "type": "create", "from": "files/concepts/distributed-systems/p95-latency.md", "to": "concepts/distributed-systems/p95-latency.md" },
+    { "type": "create", "from": "files/concepts/language/event-loop-blocking.md", "to": "concepts/language/event-loop-blocking.md" },
+    { "type": "source-finalize", "path": "sources/blog/2026-05-14-k8s-좀비-컨테이너.md" }
+  ],
+  "commit_message": "kb: ingest [k8s] 좀비 컨테이너 (17 concepts)"
+}
