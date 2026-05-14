@@ -13,7 +13,7 @@ related:
   - networking/referer-header
   - networking/image-hotlinking
   - networking/cdn-error-response-poisoning
-  - aws/cloudfront-cache-key
+  - aws/cloudfront/cache-key
 sources:
   - blog/2026-05-14-aws-cloudfront-요청-헤더-기반-컨텐츠-캐싱
 created: 2026-05-14
@@ -33,7 +33,7 @@ updated: "2026-05-14"
 
 ## 핵심 특징
 - "정공법"이 아니라 "현실적 완화 조치." Referer는 조작·누락 가능.
-- CDN에서 적용할 때는 차단 응답(403)이 캐싱돼서 정상 사용자에게 가지 않도록 [[aws/cloudfront-cache-key|cache key]] 분리가 필요 ([[networking/cdn-error-response-poisoning]]).
+- CDN에서 적용할 때는 차단 응답(403)이 캐싱돼서 정상 사용자에게 가지 않도록 [[aws/cloudfront/cache-key|cache key]] 분리가 필요 ([[networking/cdn-error-response-poisoning]]).
 - 화이트리스트(허용 목록) vs 블랙리스트(차단 목록) 운영 비용이 다르다.
 
 ## 장점
@@ -57,7 +57,7 @@ updated: "2026-05-14"
 - [[networking/referer-header|HTTP Referer]]
 - [[networking/image-hotlinking|Image Hotlinking]]
 - [[networking/cdn-error-response-poisoning|CDN Error Response Poisoning]]
-- [[aws/cloudfront-cache-key|CloudFront Cache Key]]
+- [[aws/cloudfront/cache-key|CloudFront Cache Key]]
 
 ## 관련 Source
 - [[sources/blog/2026-05-14-aws-cloudfront-요청-헤더-기반-컨텐츠-캐싱]]

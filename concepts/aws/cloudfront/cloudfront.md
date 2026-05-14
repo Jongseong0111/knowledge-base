@@ -4,14 +4,14 @@ title: AWS CloudFront
 aliases:
   - CloudFront
   - AWS CDN
-category: aws
+category: aws/cloudfront
 type: concept
 parents: []
 children:
-  - aws/cloudfront-cache-policy
-  - aws/cloudfront-cache-key
-  - aws/cloudfront-behavior
-  - aws/cloudfront-function
+  - aws/cloudfront/cache-policy
+  - aws/cloudfront/cache-key
+  - aws/cloudfront/behavior
+  - aws/cloudfront/function
   - aws/lambda-at-edge
 related: []
 sources:
@@ -32,9 +32,9 @@ Origin이 모든 지역의 사용자에게 직접 응답하면 지연도 크고 
 글로벌 사용자에 대한 응답 지연, origin 트래픽 비용, 단순 access control(헤더 기반, 지역 기반 등) 같은 문제를 edge 레벨에서 처리한다.
 
 ## 핵심 특징
-- 응답을 캐싱하는 단위는 [[aws/cloudfront-cache-key|Cache Key]]로 결정된다.
-- 라우팅·캐시 규칙은 [[aws/cloudfront-behavior|Behavior]] 단위로 묶인다.
-- Edge에서 코드 실행이 필요하면 [[aws/cloudfront-function|CloudFront Function]] 또는 [[aws/lambda-at-edge|Lambda@Edge]]를 쓴다.
+- 응답을 캐싱하는 단위는 [[aws/cloudfront/cache-key|Cache Key]]로 결정된다.
+- 라우팅·캐시 규칙은 [[aws/cloudfront/behavior|Behavior]] 단위로 묶인다.
+- Edge에서 코드 실행이 필요하면 [[aws/cloudfront/function|CloudFront Function]] 또는 [[aws/lambda-at-edge|Lambda@Edge]]를 쓴다.
 - HTTPS, 압축, gzip/brotli, signed URL/cookie, OAC 등 다양한 부가 기능.
 
 ## 장점
@@ -51,13 +51,13 @@ Origin이 모든 지역의 사용자에게 직접 응답하면 지연도 크고 
 - Referer/header 기반 접근 제어 ([[networking/referer-based-access-control]]).
 
 ## 주의할 점
-- "URL이 같다" = "응답이 같다"는 가정이 기본값. 헤더·쿠키·쿼리스트링을 캐시 키에 넣을지 명시적으로 정해야 한다 ([[aws/cloudfront-cache-policy]]).
+- "URL이 같다" = "응답이 같다"는 가정이 기본값. 헤더·쿠키·쿼리스트링을 캐시 키에 넣을지 명시적으로 정해야 한다 ([[aws/cloudfront/cache-policy]]).
 
 ## 관련 개념
-- [[aws/cloudfront-cache-policy|Cache Policy]]
-- [[aws/cloudfront-cache-key|Cache Key]]
-- [[aws/cloudfront-behavior|Behavior]]
-- [[aws/cloudfront-function|CloudFront Function]]
+- [[aws/cloudfront/cache-policy|Cache Policy]]
+- [[aws/cloudfront/cache-key|Cache Key]]
+- [[aws/cloudfront/behavior|Behavior]]
+- [[aws/cloudfront/function|CloudFront Function]]
 - [[aws/lambda-at-edge|Lambda@Edge]]
 
 ## 관련 Source

@@ -1,17 +1,17 @@
 ---
-id: cloudfront-cache-policy
+id: cache-policy
 title: CloudFront Cache Policy
 aliases:
   - Cache Policy
   - CloudFront 캐시 정책
-category: aws
+category: aws/cloudfront
 type: concept
 parents:
-  - aws/cloudfront
+  - aws/cloudfront/cloudfront
 children: []
 related:
-  - aws/cloudfront-cache-key
-  - aws/cloudfront-behavior
+  - aws/cloudfront/cache-key
+  - aws/cloudfront/behavior
 sources:
   - blog/2026-05-14-aws-cloudfront-요청-헤더-기반-컨텐츠-캐싱
 created: 2026-05-14
@@ -30,11 +30,11 @@ updated: "2026-05-14"
 "이 요청은 어떤 cache key로 식별되고 얼마나 오래 캐싱되는가"를 한 곳에서 통제한다.
 
 ## 핵심 특징
-- Cache key에 포함할 헤더 최대 10개 ([[aws/cloudfront-cache-key]]에 직접 영향).
+- Cache key에 포함할 헤더 최대 10개 ([[aws/cloudfront/cache-key]]에 직접 영향).
 - Query string은 all / none / 화이트리스트 형태로 선택 가능.
 - Cookies도 유사한 정책.
 - Min/Default/Max TTL 설정.
-- 정책 자체는 Behavior에 연결되어야 발효 ([[aws/cloudfront-behavior]]).
+- 정책 자체는 Behavior에 연결되어야 발효 ([[aws/cloudfront/behavior]]).
 
 ## 장점
 - 정책 단위 재사용이 가능하다.
@@ -52,9 +52,9 @@ updated: "2026-05-14"
 - "캐시 안 함"이 필요한 응답(예: 인증 토큰별 응답)은 cache policy로 다 막기보다 Origin Cache-Control 헤더와 함께 설계.
 
 ## 관련 개념
-- [[aws/cloudfront-cache-key|Cache Key]]
-- [[aws/cloudfront-behavior|Behavior]]
-- [[aws/cloudfront|CloudFront]]
+- [[aws/cloudfront/cache-key|Cache Key]]
+- [[aws/cloudfront/behavior|Behavior]]
+- [[aws/cloudfront/cloudfront|CloudFront]]
 
 ## 관련 Source
 - [[sources/blog/2026-05-14-aws-cloudfront-요청-헤더-기반-컨텐츠-캐싱]]

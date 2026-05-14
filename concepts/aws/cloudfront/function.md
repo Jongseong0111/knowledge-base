@@ -1,17 +1,17 @@
 ---
-id: cloudfront-function
+id: function
 title: CloudFront Function
 aliases:
   - CloudFront Functions
   - CFF
-category: aws
+category: aws/cloudfront
 type: concept
 parents:
-  - aws/cloudfront
+  - aws/cloudfront/cloudfront
 children: []
 related:
   - aws/lambda-at-edge
-  - aws/cloudfront-behavior
+  - aws/cloudfront/behavior
 sources:
   - blog/2026-05-14-aws-cloudfront-요청-헤더-기반-컨텐츠-캐싱
 created: 2026-05-14
@@ -52,7 +52,7 @@ updated: "2026-05-14"
 
 ## 관련 개념
 - [[aws/lambda-at-edge|Lambda@Edge]]
-- [[aws/cloudfront-behavior|Behavior]]
+- [[aws/cloudfront/behavior|Behavior]]
 
 ## 관련 Source
 - [[sources/blog/2026-05-14-aws-cloudfront-요청-헤더-기반-컨텐츠-캐싱]]

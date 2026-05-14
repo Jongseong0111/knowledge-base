@@ -6,26 +6,26 @@
 | /proc/PID/ns | concepts/infra/pid-namespace-files.md |
 | 0xbadf3200 sentinel | concepts/infra/nvidia-driver-gpu-fault.md |
 | 95th percentile latency | concepts/distributed-systems/p95-latency.md |
-| AWS CDN | concepts/aws/cloudfront.md |
-| AWS CloudFront | concepts/aws/cloudfront.md |
-| Behavior | concepts/aws/cloudfront-behavior.md |
+| AWS CDN | concepts/aws/cloudfront/cloudfront.md |
+| AWS CloudFront | concepts/aws/cloudfront/cloudfront.md |
+| Behavior | concepts/aws/cloudfront/behavior.md |
 | CDN Error Response Poisoning | concepts/networking/cdn-error-response-poisoning.md |
-| CFF | concepts/aws/cloudfront-function.md |
-| Cache Key | concepts/aws/cloudfront-cache-key.md |
-| Cache Policy | concepts/aws/cloudfront-cache-policy.md |
-| CloudFront Behavior | concepts/aws/cloudfront-behavior.md |
-| CloudFront Cache Key | concepts/aws/cloudfront-cache-key.md |
-| CloudFront Cache Policy | concepts/aws/cloudfront-cache-policy.md |
-| CloudFront Function | concepts/aws/cloudfront-function.md |
-| CloudFront Functions | concepts/aws/cloudfront-function.md |
-| CloudFront | concepts/aws/cloudfront.md |
-| CloudFront 캐시 정책 | concepts/aws/cloudfront-cache-policy.md |
-| CloudFront 캐시 키 | concepts/aws/cloudfront-cache-key.md |
+| CFF | concepts/aws/cloudfront/function.md |
+| Cache Key | concepts/aws/cloudfront/cache-key.md |
+| Cache Policy | concepts/aws/cloudfront/cache-policy.md |
+| CloudFront Behavior | concepts/aws/cloudfront/behavior.md |
+| CloudFront Cache Key | concepts/aws/cloudfront/cache-key.md |
+| CloudFront Cache Policy | concepts/aws/cloudfront/cache-policy.md |
+| CloudFront Function | concepts/aws/cloudfront/function.md |
+| CloudFront Functions | concepts/aws/cloudfront/function.md |
+| CloudFront | concepts/aws/cloudfront/cloudfront.md |
+| CloudFront 캐시 정책 | concepts/aws/cloudfront/cache-policy.md |
+| CloudFront 캐시 키 | concepts/aws/cloudfront/cache-key.md |
 | Container Init Process | concepts/k8s/container-init-process.md |
 | Event Loop Blocking (Python async) | concepts/language/event-loop-blocking.md |
 | GPU register read failure | concepts/infra/nvidia-driver-gpu-fault.md |
 | HTTP Referer Header | concepts/networking/referer-header.md |
-| Header 기반 캐싱 | concepts/aws/cloudfront-cache-key.md |
+| Header 기반 캐싱 | concepts/aws/cloudfront/cache-key.md |
 | Image Hotlinking | concepts/networking/image-hotlinking.md |
 | L@E | concepts/aws/lambda-at-edge.md |
 | Lambda at Edge | concepts/aws/lambda-at-edge.md |
@@ -56,7 +56,7 @@
 | Service Endpoint 제외 (Readiness 실패 시) | concepts/k8s/service-endpoint-exclusion.md |
 | Zombie Container | concepts/k8s/zombie-container.md |
 | asyncio event loop blocking | concepts/language/event-loop-blocking.md |
-| cache behavior | concepts/aws/cloudfront-behavior.md |
+| cache behavior | concepts/aws/cloudfront/behavior.md |
 | cache poisoning by error | concepts/networking/cdn-error-response-poisoning.md |
 | cached 403 trap | concepts/networking/cdn-error-response-poisoning.md |
 | connection refused vs timeout | concepts/k8s/connection-refused-vs-timeout.md |
@@ -67,7 +67,7 @@
 | containerd | concepts/k8s/containerd.md |
 | endpoint eviction | concepts/k8s/service-endpoint-exclusion.md |
 | endpoint slice removal | concepts/k8s/service-endpoint-exclusion.md |
-| header-based caching | concepts/aws/cloudfront-cache-key.md |
+| header-based caching | concepts/aws/cloudfront/cache-key.md |
 | hotlink prevention | concepts/networking/referer-based-access-control.md |
 | hotlinking | concepts/networking/image-hotlinking.md |
 | image leeching | concepts/networking/image-hotlinking.md |
@@ -93,7 +93,7 @@
 | tail latency p95 | concepts/distributed-systems/p95-latency.md |
 | zombie pod | concepts/k8s/zombie-container.md |
 | 동기 호출로 event loop 점유 | concepts/language/event-loop-blocking.md |
-| 동작 | concepts/aws/cloudfront-behavior.md |
+| 동작 | concepts/aws/cloudfront/behavior.md |
 | 라이브니스 프로브 | concepts/k8s/liveness-probe.md |
 | 레디니스 프로브 | concepts/k8s/readiness-probe.md |
 | 로그가 그냥 끊김 | concepts/infra/sigkill-silent-log-pattern.md |

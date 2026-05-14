@@ -1,18 +1,18 @@
 ---
-id: cloudfront-behavior
+id: behavior
 title: CloudFront Behavior
 aliases:
   - Behavior
   - 동작
   - cache behavior
-category: aws
+category: aws/cloudfront
 type: concept
 parents:
-  - aws/cloudfront
+  - aws/cloudfront/cloudfront
 children: []
 related:
-  - aws/cloudfront-cache-policy
-  - aws/cloudfront-function
+  - aws/cloudfront/cache-policy
+  - aws/cloudfront/function
   - aws/lambda-at-edge
 sources:
   - blog/2026-05-14-aws-cloudfront-요청-헤더-기반-컨텐츠-캐싱
@@ -33,7 +33,7 @@ updated: "2026-05-14"
 
 ## 핵심 특징
 - path pattern (예: `/image/*`)으로 매칭, 첫 매치 우선.
-- 각 Behavior에 [[aws/cloudfront-cache-policy|Cache Policy]] 1개, viewer/origin request response 단계에 함수 0~1개씩 연결.
+- 각 Behavior에 [[aws/cloudfront/cache-policy|Cache Policy]] 1개, viewer/origin request response 단계에 함수 0~1개씩 연결.
 - Origin Request Policy로 origin forward 항목을 별도 제어.
 
 ## 장점
@@ -50,8 +50,8 @@ updated: "2026-05-14"
 - Cache policy를 새로 만들었으면 Behavior에 연결해야 발효 — 이걸 잊으면 정책 변경이 무효.
 
 ## 관련 개념
-- [[aws/cloudfront-cache-policy|Cache Policy]]
-- [[aws/cloudfront-function|CloudFront Function]]
+- [[aws/cloudfront/cache-policy|Cache Policy]]
+- [[aws/cloudfront/function|CloudFront Function]]
 - [[aws/lambda-at-edge|Lambda@Edge]]
 
 ## 관련 Source

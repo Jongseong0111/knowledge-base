@@ -9,11 +9,11 @@ captured: 2026-05-14
 language: ko
 type: source
 extracted_concepts:
-  - aws/cloudfront
-  - aws/cloudfront-cache-policy
-  - aws/cloudfront-cache-key
-  - aws/cloudfront-behavior
-  - aws/cloudfront-function
+  - aws/cloudfront/cloudfront
+  - aws/cloudfront/cache-policy
+  - aws/cloudfront/cache-key
+  - aws/cloudfront/behavior
+  - aws/cloudfront/function
   - aws/lambda-at-edge
   - networking/referer-header
   - networking/referer-based-access-control
@@ -45,11 +45,11 @@ local_archive: ""
 - 새 abusing platform을 조기에 발견하려면 어떤 metric을 두어야 하나 (Referer별 4xx/2xx 분포 등)?
 
 ## 추출된 개념
-- ✅ aws/cloudfront (new)
-- ✅ aws/cloudfront-cache-policy (new)
-- ✅ aws/cloudfront-cache-key (new)
-- ✅ aws/cloudfront-behavior (new)
-- ✅ aws/cloudfront-function (new)
+- ✅ aws/cloudfront/cloudfront (new)
+- ✅ aws/cloudfront/cache-policy (new)
+- ✅ aws/cloudfront/cache-key (new)
+- ✅ aws/cloudfront/behavior (new)
+- ✅ aws/cloudfront/function (new)
 - ✅ aws/lambda-at-edge (new)
 - ✅ networking/referer-header (new)
 - ✅ networking/referer-based-access-control (new)

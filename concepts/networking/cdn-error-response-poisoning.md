@@ -10,7 +10,7 @@ type: concept
 parents: []
 children: []
 related:
-  - aws/cloudfront-cache-key
+  - aws/cloudfront/cache-key
   - networking/referer-based-access-control
 sources:
   - blog/2026-05-14-aws-cloudfront-요청-헤더-기반-컨텐츠-캐싱
@@ -32,7 +32,7 @@ CDN의 기본은 "URL이 같으면 같은 응답." 이 가정 위에 access cont
 ## 핵심 특징
 - 증상: 차단 룰을 켠 직후 정상 사용자에게서도 403/4xx가 보이기 시작한다.
 - 원인: edge 함수의 403 응답이 cache key에 access-decision 변수가 빠진 채 캐싱됨.
-- 해결: access decision의 입력(Referer, 인증 토큰 hash 등)을 cache key에 포함시켜 정상/차단 응답을 서로 다른 캐시 엔트리로 분리 ([[aws/cloudfront-cache-key]]).
+- 해결: access decision의 입력(Referer, 인증 토큰 hash 등)을 cache key에 포함시켜 정상/차단 응답을 서로 다른 캐시 엔트리로 분리 ([[aws/cloudfront/cache-key]]).
 - 보조: 에러 응답에 `Cache-Control: no-store`를 명시.
 
 ## 장점
@@ -49,7 +49,7 @@ CDN의 기본은 "URL이 같으면 같은 응답." 이 가정 위에 access cont
 - "정상은 200, 외부는 403"이라는 의도가 캐시 키에 반영돼야 비로소 안전하다.
 
 ## 관련 개념
-- [[aws/cloudfront-cache-key|CloudFront Cache Key]]
+- [[aws/cloudfront/cache-key|CloudFront Cache Key]]
 - [[networking/referer-based-access-control|Referer-based Access Control]]
 
 ## 관련 Source

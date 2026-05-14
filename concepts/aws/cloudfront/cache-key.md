@@ -1,18 +1,18 @@
 ---
-id: cloudfront-cache-key
+id: cache-key
 title: CloudFront Cache Key
 aliases:
   - Cache Key
   - CloudFront 캐시 키
   - header-based caching
   - Header 기반 캐싱
-category: aws
+category: aws/cloudfront
 type: concept
 parents:
-  - aws/cloudfront
+  - aws/cloudfront/cloudfront
 children: []
 related:
-  - aws/cloudfront-cache-policy
+  - aws/cloudfront/cache-policy
   - networking/cdn-error-response-poisoning
   - networking/referer-header
 sources:
@@ -55,7 +55,7 @@ updated: "2026-05-14"
 - "차단을 위한 403"도 응답이다. 차단 로직 이전에 키 분리부터 ([[networking/cdn-error-response-poisoning]]).
 
 ## 관련 개념
-- [[aws/cloudfront-cache-policy|Cache Policy]]
+- [[aws/cloudfront/cache-policy|Cache Policy]]
 - [[networking/cdn-error-response-poisoning|CDN Error Response Poisoning]]
 - [[networking/referer-header|Referer Header]]
 

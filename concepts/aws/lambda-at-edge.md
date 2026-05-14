@@ -7,11 +7,11 @@ aliases:
 category: aws
 type: concept
 parents:
-  - aws/cloudfront
+  - aws/cloudfront/cloudfront
 children: []
 related:
-  - aws/cloudfront-function
-  - aws/cloudfront-behavior
+  - aws/cloudfront/function
+  - aws/cloudfront/behavior
 sources:
   - blog/2026-05-14-aws-cloudfront-요청-헤더-기반-컨텐츠-캐싱
 created: 2026-05-14
@@ -33,7 +33,7 @@ Edge 단에서 origin까지 못 보내는 정책 결정(인증, 동적 redirect,
 - 4개 trigger 지점(viewer/origin × request/response).
 - 외부 호출, 파일 처리 가능.
 - 배포가 느리다 (전 region replication).
-- 비용·지연이 [[aws/cloudfront-function]]보다 비싸다.
+- 비용·지연이 [[aws/cloudfront/function]]보다 비싸다.
 
 ## 장점
 - Edge에서 복잡한 로직.
@@ -48,11 +48,11 @@ Edge 단에서 origin까지 못 보내는 정책 결정(인증, 동적 redirect,
 - 동적 redirect, 인증된 사용자에 따른 분기.
 
 ## 주의할 점
-- 단순 차단·rewrite는 [[aws/cloudfront-function]]으로 가는 게 일반적으로 더 낫다.
+- 단순 차단·rewrite는 [[aws/cloudfront/function]]으로 가는 게 일반적으로 더 낫다.
 
 ## 관련 개념
-- [[aws/cloudfront-function|CloudFront Function]]
-- [[aws/cloudfront-behavior|Behavior]]
+- [[aws/cloudfront/function|CloudFront Function]]
+- [[aws/cloudfront/behavior|Behavior]]
 
 ## 관련 Source
 - [[sources/blog/2026-05-14-aws-cloudfront-요청-헤더-기반-컨텐츠-캐싱]]
