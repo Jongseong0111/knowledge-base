@@ -1,0 +1,16 @@
+{
+  "actions": [
+    { "type": "create", "from": "files/concepts/aws/cloudfront.md", "to": "concepts/aws/cloudfront.md" },
+    { "type": "create", "from": "files/concepts/aws/cloudfront-cache-policy.md", "to": "concepts/aws/cloudfront-cache-policy.md" },
+    { "type": "create", "from": "files/concepts/aws/cloudfront-cache-key.md", "to": "concepts/aws/cloudfront-cache-key.md" },
+    { "type": "create", "from": "files/concepts/aws/cloudfront-behavior.md", "to": "concepts/aws/cloudfront-behavior.md" },
+    { "type": "create", "from": "files/concepts/aws/cloudfront-function.md", "to": "concepts/aws/cloudfront-function.md" },
+    { "type": "create", "from": "files/concepts/aws/lambda-at-edge.md", "to": "concepts/aws/lambda-at-edge.md" },
+    { "type": "create", "from": "files/concepts/networking/referer-header.md", "to": "concepts/networking/referer-header.md" },
+    { "type": "create", "from": "files/concepts/networking/referer-based-access-control.md", "to": "concepts/networking/referer-based-access-control.md" },
+    { "type": "create", "from": "files/concepts/networking/image-hotlinking.md", "to": "concepts/networking/image-hotlinking.md" },
+    { "type": "create", "from": "files/concepts/networking/cdn-error-response-poisoning.md", "to": "concepts/networking/cdn-error-response-poisoning.md" },
+    { "type": "source-finalize", "path": "sources/blog/2026-05-14-aws-cloudfront-요청-헤더-기반-컨텐츠-캐싱.md" }
+  ],
+  "commit_message": "kb: ingest [AWS] Cloudfront - 요청 헤더 기반 컨텐츠 캐싱 (10 concepts)"
+}
