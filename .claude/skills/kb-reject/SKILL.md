@@ -10,7 +10,7 @@ Mark a draft as rejected. The draft directory moves to `drafts/rejected/`, with 
 ## Setup
 
 ```bash
-KB="${KB:-/Users/seonghyun/acloset-agent/base/knowledge-base}"
+KB="${KB:-/Users/seonghyun/personal-agent/knowledge-base}"
 cd "$KB"
 DRAFT_DIR="$1"
 REASON="$2"

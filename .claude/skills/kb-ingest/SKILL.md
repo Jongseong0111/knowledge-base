@@ -17,7 +17,7 @@ The user then reviews and runs `/kb-approve <draft-dir>` or `/kb-reject <draft-d
 ## Setup
 
 ```bash
-KB="${KB:-/Users/seonghyun/acloset-agent/base/knowledge-base}"
+KB="${KB:-/Users/seonghyun/personal-agent/knowledge-base}"
 cd "$KB"
 ```
 

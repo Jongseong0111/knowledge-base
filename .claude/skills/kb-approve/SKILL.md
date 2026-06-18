@@ -10,7 +10,7 @@ Apply a draft package to `concepts/`, finalize the source note, regenerate inlin
 ## Setup
 
 ```bash
-KB="${KB:-/Users/seonghyun/acloset-agent/base/knowledge-base}"
+KB="${KB:-/Users/seonghyun/personal-agent/knowledge-base}"
 cd "$KB"
 DRAFT_DIR="$1"   # e.g., drafts/pending/2026-05-14-sqs-message-group
 ```

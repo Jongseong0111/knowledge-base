@@ -37,7 +37,7 @@ Query may be a phrase ("Message Group ID"), a single word ("SQS"), or a slug-lik
 Run, in this order, using shell:
 
 ```bash
-KB="${KB:-/Users/seonghyun/acloset-agent/base/knowledge-base}"
+KB="${KB:-/Users/seonghyun/personal-agent/knowledge-base}"
 q="$1"
 q_lower=$(echo "$q" | tr '[:upper:]' '[:lower:]' | sed 's/^ *//; s/ *$//')
 q_slug=$(echo "$q_lower" | tr ' _' '-')
@@ -79,6 +79,6 @@ If more than 10 matches: show top 10 by priority and append `... and <N> more`.
 
 ## Notes
 
-- Always use `KB="${KB:-/Users/seonghyun/acloset-agent/base/knowledge-base}"` at the top.
+- Always use `KB="${KB:-/Users/seonghyun/personal-agent/knowledge-base}"` at the top.
 - Tolerate missing frontmatter (e.g., `_index.md` files): swallow `yq` errors and skip.
 - This is the primary "duplicate detection" for `/kb-ingest`. Be consistent and predictable.
