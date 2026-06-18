@@ -92,8 +92,7 @@ RULES
 - key_claims: only what the article explicitly asserts. Inferences go in open_questions if relevant.
 - open_questions: deeper questions a senior developer would ask after reading.
   Use concrete technical terms, not vague phrasing.
-- candidate_concepts: AGGRESSIVELY DECOMPOSE.
-  Every named technical term is a candidate. BUT classify each one — see "kind" below.
+- candidate_concepts: 필요한 것만. 독립적으로 한 문장 정의가 되고, 출처와 무관하게 다시 찾아볼 가치가 있는 용어만 standalone 후보로. 한 소스당 보통 소수(수 개). 한 줄로 끝나는 사소한 항목·비교 포인트·상태/실패모드는 standalone 이 아니라 kind="aspect" 로(부모 또는 해당 세부영역 overview 에 흡수). 기본 편향은 "더 적은 개념". 각 후보를 kind 로 분류 — see "kind" below.
 - For each candidate include:
   - name: canonical-looking name (the most formal form)
   - aliases: list of variants seen in the body or commonly used
@@ -101,6 +100,9 @@ RULES
   - kind: "standalone" or "aspect" — see classification rules below
   - aspect_of: if kind=="aspect", which parent concept it belongs under (e.g., "container", "service"). Empty if standalone.
   - parents_guess: list of likely parent concept paths under a category like aws/sqs
+  - category_path: "<주제>/<세부>" 형태의 배치 경로. 주제=넓은 도메인(language, ai, aws, k8s, networking, security ...), 세부=구체 영역(go, python, cloudfront ...).
+    같은 주제·같은 대상(언어/서비스 등)에 속하는 후보들은 이름 접두가 안 겹쳐도 같은 <세부> 로 묶어라(예: "고루틴", "채널" → category_path: "language/go").
+    한 세부영역에 2개 이상 standalone 이 모이면, 그 영역 개요를 위한 overview 후보(name 예: "Go 언어 개요", category_path 동일)도 함께 제시하라.
 
 CLASSIFICATION — standalone vs aspect
 
@@ -130,7 +132,7 @@ HEURISTICS — if ANY of these signals fires, it's likely an aspect:
 6. specific failure mode of a general subsystem
    (e.g., "PCIe link loss" — link loss is a failure mode of PCIe → aspect_of: "pcie")
 
-When in doubt, prefer standalone (humans will demote in review if needed). But apply the heuristics first.
+When in doubt, prefer FEWER concepts: lean aspect (fold into parent/overview), not standalone. Humans will promote in review if they want more. Apply the heuristics first.
 
 OUTPUT
 Valid JSON only. Schema:
@@ -145,7 +147,8 @@ Valid JSON only. Schema:
       "blurb": string,
       "kind": "standalone" | "aspect",
       "aspect_of": string,
-      "parents_guess": [string]
+      "parents_guess": [string],
+      "category_path": string
     }
   ]
 }
