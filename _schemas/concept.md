@@ -22,33 +22,30 @@ created: YYYY-MM-DD               # required.
 updated: YYYY-MM-DD               # required.
 ```
 
-## Body sections (template)
+## Body sections (template) — 경량·유연
 
+필수 섹션 2개만 강제한다. 나머지는 **내용이 있을 때만** 넣는다.
+빈 섹션이나 "TBD" 자리표시자를 만들지 않는다(채울 내용 없으면 섹션 자체를 뺀다).
+
+필수:
 ````
 # <title>
 
 ## 정의
-> One-sentence definition.
+> 한 문장 정의.
 
-## 왜 존재하는가
+## 핵심
+- 핵심 포인트 bullet (2~6개 권장)
+````
 
-## 어떤 문제를 해결하는가
-
-## 핵심 특징
-
-## 장점
-
-## 단점 / 트레이드오프
-
-## 실무 사용 사례
-
+선택(내용 있을 때만, 순서 자유):
+````
+## 비교            # 다른 개념/언어/도구와의 차이
+## 트레이드오프
 ## 주의할 점
-
-## 관련 개념
-- [[<category/path/id>|<display name>]]
-
-## 관련 Source
-- [[sources/<source_type>/<source-id>]]
+## 실무 사용 사례
+## 관련 개념        # [[category/path/id|display]]
+## 관련 Source      # [[sources/<source_type>/<source-id>]]
 ````
 
 ## Wikilink format
