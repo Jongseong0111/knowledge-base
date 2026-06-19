@@ -1,0 +1,34 @@
+{
+  "actions": [
+    {
+      "type": "create",
+      "from": "files/concepts/network/_index.md",
+      "to": "concepts/network/_index.md"
+    },
+    {
+      "type": "create",
+      "from": "files/concepts/network/api-architecture.md",
+      "to": "concepts/network/api-architecture.md"
+    },
+    {
+      "type": "create",
+      "from": "files/concepts/network/rest.md",
+      "to": "concepts/network/rest.md"
+    },
+    {
+      "type": "create",
+      "from": "files/concepts/network/grpc.md",
+      "to": "concepts/network/grpc.md"
+    },
+    {
+      "type": "create",
+      "from": "files/concepts/network/graphql.md",
+      "to": "concepts/network/graphql.md"
+    },
+    {
+      "type": "source-finalize",
+      "path": "sources/conversation/2026-06-19-rest-api-설명.md"
+    }
+  ],
+  "commit_message": "kb: ingest REST API 설명 (4 concepts)"
+}
