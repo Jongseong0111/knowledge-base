@@ -23,3 +23,7 @@ Run inside a Claude Code session in this repo:
 - `/kb-search <query>` — search concepts by title/alias
 
 See `docs/specs/` (separate design doc) for the full design.
+
+## Automation
+
+KB main 브랜치에 푸시되면 [knowledge-base-site](https://github.com/Jongseong0111/knowledge-base-site) 빌드가 자동 트리거된다.
