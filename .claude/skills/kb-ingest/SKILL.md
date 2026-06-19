@@ -266,6 +266,8 @@ ASPECT handling (candidates with kind=="aspect")
 - The aspect's content (blurb + any source-derived detail) becomes a body section
   on the parent concept (identified by `aspect_of`).
 - Resolving the parent:
+  - If the aspect is a thin/one-liner or a cross-area comparison point and its <세부> has an overview,
+    fold it into that overview as a bullet/section (e.g., "## 비교", "## 기타") instead of any standalone parent.
   - If parent is in the current batch as a standalone candidate, merge into that file's body.
   - Else if parent exists in `concepts/` already (per Phase 4 search), produce an
     "update" action that adds the aspect section to the existing file.
@@ -279,27 +281,14 @@ ASPECT handling (candidates with kind=="aspect")
       - 'connection refused vs timeout' → merged into networking/tcp-connection-errors.md (Comparison)"
 
 FOLDER HIERARCHY (for standalone candidates)
-- Detect families: 2+ standalone candidates share the same prefix or explicit parent.
-  Examples of family detection:
-  - Common name prefix: "cloudfront", "cloudfront-behavior", "cloudfront-cache-key"
-    → family root = "cloudfront", children = "behavior", "cache-key"
-  - Explicit parent in parents_guess: all candidates list "aws/sqs/sqs" as parent
-    → family root = "sqs"
-- When a family of size >= 2 is detected:
-  - Create a folder named after the family root under the category.
-  - Place the family root's own file at `<parent>/<parent>.md`.
-    (Strip the family prefix from child names when placing.)
-  - Place all children at `<parent>/<child-name>.md` (without the prefix).
-  - Example: cloudfront family produces:
-    `concepts/aws/cloudfront/cloudfront.md`
-    `concepts/aws/cloudfront/behavior.md`        (not cloudfront-behavior.md)
-    `concepts/aws/cloudfront/cache-key.md`       (not cloudfront-cache-key.md)
-    `concepts/aws/cloudfront/cache-policy.md`
-    `concepts/aws/cloudfront/function.md`
-- A solo standalone (no siblings, no family) stays flat at `concepts/<category>/<name>.md`.
-- Max nesting depth: 2 (category/family/concept). Do not create sub-families.
-  If a deeper grouping seems needed, surface it as a note in draft.md §2 — user
-  decides later via /kb-promote.
+- 배치는 candidate.category_path("<주제>/<세부>")를 따른다.
+  파일 경로 = concepts/<category_path>/<id>.md  (예: concepts/language/go/goroutine.md)
+- 같은 <세부> 에 standalone 이 2개 이상이면 그 영역의 overview 를 둔다:
+    concepts/<주제>/<세부>/overview.md   (영역 개요 — 정의 + 강점/요지 + 다른 영역과의 비교 언급)
+  overview 후보가 Phase 3 에서 제시됐으면 그것을 쓰고, 없으면 영역 요지로 생성한다.
+- 같은 <세부> 의 개별 standalone 은 concepts/<주제>/<세부>/<id>.md 로 평평하게 둔다.
+- <세부> 가 없는(주제 직속) solo standalone 은 concepts/<주제>/<id>.md.
+- 최대 깊이 3(concepts/<주제>/<세부>/<id>). 더 깊은 그룹이 필요해 보이면 draft.md §2 에 노트로 남기고 사람이 결정.
 
 CATEGORIES
 - The seed categories (`aws`, `distributed-systems`, `database`, `infra`, `k8s`,
