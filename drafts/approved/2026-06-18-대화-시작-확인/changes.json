@@ -1,0 +1,13 @@
+{
+  "actions": [
+    { "type": "create", "from": "files/concepts/ai/_index.md", "to": "concepts/ai/_index.md" },
+    { "type": "create", "from": "files/concepts/language/go/overview.md", "to": "concepts/language/go/overview.md" },
+    { "type": "create", "from": "files/concepts/language/go/goroutine.md", "to": "concepts/language/go/goroutine.md" },
+    { "type": "create", "from": "files/concepts/language/go/channel.md", "to": "concepts/language/go/channel.md" },
+    { "type": "create", "from": "files/concepts/language/python/concurrency.md", "to": "concepts/language/python/concurrency.md" },
+    { "type": "create", "from": "files/concepts/ai/harness-engineering.md", "to": "concepts/ai/harness-engineering.md" },
+    { "type": "create", "from": "files/concepts/ai/multiagent-orchestration.md", "to": "concepts/ai/multiagent-orchestration.md" },
+    { "type": "source-finalize", "path": "sources/conversation/2026-06-18-대화-시작-확인.md" }
+  ],
+  "commit_message": "kb: ingest 대화 시작 확인 (6 concepts)"
+}
