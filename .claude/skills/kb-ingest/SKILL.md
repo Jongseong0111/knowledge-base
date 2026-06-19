@@ -102,7 +102,7 @@ RULES
   - parents_guess: list of likely parent concept paths under a category like aws/sqs
   - category_path: "<주제>/<세부>" 형태의 배치 경로. 주제=넓은 도메인(language, ai, aws, k8s, networking, security ...), 세부=구체 영역(go, python, cloudfront ...).
     같은 주제·같은 대상(언어/서비스 등)에 속하는 후보들은 이름 접두가 안 겹쳐도 같은 <세부> 로 묶어라(예: "고루틴", "채널" → category_path: "language/go").
-    한 세부영역에 2개 이상 standalone 이 모이면, 그 영역 개요를 위한 overview 후보(name 예: "Go 언어 개요", category_path 동일)도 함께 제시하라.
+    overview 후보는 **그 영역에 대한 개요 수준의 내용(넓은 정의·요지·다른 영역과의 비교)이 소스에 실제로 있을 때만** 제시하라(name 예: "Go 언어 개요"). 단지 standalone 이 여럿이라는 이유로 overview 를 만들지 마라 — 나열 목록뿐이면 만들지 않는다.
 
 CLASSIFICATION — standalone vs aspect
 
@@ -243,7 +243,10 @@ PRODUCE the following files (return as a JSON dict of relative-path → file con
 
 3. drafts/pending/<source-id>/files/concepts/<category>/<id>.md (one per affected concept)
    - For new candidates: frontmatter per _schemas/concept.md + LIGHT body template.
-     Follow the LIGHT template in _schemas/concept.md: 필수는 ## 정의 + ## 핵심 뿐. 선택 섹션은 내용이 있을 때만 넣는다. 빈 섹션이나 "TBD" 자리표시자를 만들지 말 것 — 채울 내용이 없으면 그 섹션을 생략한다.
+     **개념 문서는 소스 요약이 아니라, 그 개념 자체를 제대로 정리한 글이다.** 소스는 이 개념을 끄집어낸 트리거·맥락일 뿐. 개념을 연구해서 깊이 있게 정리하라:
+       - 우선 모델 지식으로 정의·동작 원리·핵심·주의점을 채운다(소스에 없던 내용도 그 개념에 맞으면 포함).
+       - 익숙치 않은 용어이거나 최신 사실/수치가 필요하면 WebSearch/WebFetch 로 보강한다(특히 신조어·도구·버전 의존 사실). 확인 안 된 추정은 단정하지 말고 "확인 필요"로 표시.
+     양식은 LIGHT (_schemas/concept.md): 필수는 ## 정의 + ## 핵심. 그 외 섹션(## 동작 방식, ## 주의할 점, ## 비교 등)은 **내용이 있으면** 자유롭게 추가. 빈 섹션이나 "TBD" 자리표시자는 만들지 말 것 — 깊이는 내용으로 채우되 빈칸은 두지 않는다.
    - For update candidates: merge the existing body with new content for the relevant sections; result is the FINAL body (not a diff).
 
 4. drafts/pending/<source-id>/changes.json
@@ -285,9 +288,10 @@ ASPECT handling (candidates with kind=="aspect")
 FOLDER HIERARCHY (for standalone candidates)
 - 배치는 candidate.category_path("<주제>/<세부>")를 따른다.
   파일 경로 = concepts/<category_path>/<id>.md  (예: concepts/language/go/goroutine.md)
-- 같은 <세부> 에 standalone 이 2개 이상이면 그 영역의 overview 를 둔다:
-    concepts/<주제>/<세부>/overview.md   (영역 개요 — 정의 + 강점/요지 + 다른 영역과의 비교 언급)
-  overview 후보가 Phase 3 에서 제시됐으면 그것을 쓰고, 없으면 영역 요지로 생성한다.
+- overview 후보가 Phase 3 에서 제시된 경우에만(= 그 영역에 개요 수준 내용이 있을 때) 그 영역에 overview 를 둔다:
+    concepts/<주제>/<세부>/overview.md   (영역 개요 — 정의 + 요지 + 다른 영역과의 비교)
+  단지 standalone 이 여럿이라는 이유로 만들지 않는다. 나열뿐이면 overview 없이 개별 개념만 둔다.
+  overview 가 없고 담을 부모도 없는 thin/언급 항목은 버린다(개념화하지 않음).
 - 같은 <세부> 의 개별 standalone 은 concepts/<주제>/<세부>/<id>.md 로 평평하게 둔다.
 - <세부> 가 없는(주제 직속) solo standalone 은 concepts/<주제>/<id>.md.
 - 최대 깊이 3(concepts/<주제>/<세부>/<id>). 더 깊은 그룹이 필요해 보이면 draft.md §2 에 노트로 남기고 사람이 결정.
