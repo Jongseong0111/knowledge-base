@@ -242,8 +242,8 @@ PRODUCE the following files (return as a JSON dict of relative-path → file con
    - Section 8 mirrors changes.json in human-readable form.
 
 3. drafts/pending/<source-id>/files/concepts/<category>/<id>.md (one per affected concept)
-   - For new candidates: frontmatter per _schemas/concept.md + body template, partially filled where confident.
-     Use "TBD: 사람 확인" markers in body sections you cannot fill confidently.
+   - For new candidates: frontmatter per _schemas/concept.md + LIGHT body template.
+     Follow the LIGHT template in _schemas/concept.md: 필수는 ## 정의 + ## 핵심 뿐. 선택 섹션은 내용이 있을 때만 넣는다. 빈 섹션이나 "TBD" 자리표시자를 만들지 말 것 — 채울 내용이 없으면 그 섹션을 생략한다.
    - For update candidates: merge the existing body with new content for the relevant sections; result is the FINAL body (not a diff).
 
 4. drafts/pending/<source-id>/changes.json
@@ -260,6 +260,8 @@ RULES
 - aliases in concept frontmatter: include ALL aliases from candidate.aliases, plus the original `name` if `title` differs.
 - parents/children/related: fill from candidate.parents_guess and any related candidates in this batch; leave [] if none.
 - created and updated: today (YYYY-MM-DD).
+- 세부영역 overview 파일이 있으면 그 개념들을 wikilink 로 묶고, 흡수된 aspect/thin 항목은 overview 의 bullet/비교 절로 넣는다(별도 파일 만들지 않음).
+- 개념 경로는 candidate.category_path 를 따른다(concepts/<주제>/<세부>/<id>.md).
 
 ASPECT handling (candidates with kind=="aspect")
 - Do NOT create a separate concept file for aspects.

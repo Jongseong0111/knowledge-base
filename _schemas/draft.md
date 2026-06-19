@@ -32,10 +32,19 @@ A draft cover MUST contain these sections in this order:
 ## 1. Source 정보
 - title, url, source_type, captured date, author, language
 
-## 2. 변경 사항 요약
-- New concepts: <list>
-- Updated concepts: <list>
-- Proposed tree (depth ≤ 3, ASCII)
+## 2. 제안 — 개념 트리 (사람이 고르는 곳)
+- `<주제>/<세부>/` 계층의 ASCII 트리(depth ≤ 3).
+- 각 노드에 태그: `[개념]`(독립 파일) 또는 `[언급]`(thin/aspect → overview 흡수) + 한 줄 사유.
+- New concepts / Updated concepts 목록.
+- 예:
+  ```
+  language/go/
+    overview.md   [개념] Go 개요
+    goroutine.md  [개념] 고루틴
+    channel.md    [개념] 채널
+  ai/
+    dive-coding   [언급] 한 줄 → ai/overview bullet
+  ```
 
 ## 3. 파일별 미리보기 (위치)
 - `files/concepts/<category>/<id>.md` — short note on what's in it
@@ -55,11 +64,11 @@ A draft cover MUST contain these sections in this order:
 (carried over from source note)
 
 ## 7. Review checklist
-- [ ] 개념 분해 입자도 적절한가
+- [ ] 트리의 개념/언급 구분이 맞나 (병합/제외/추가/이동할 것 표시)
+- [ ] <주제>/<세부> 배치가 맞나
+- [ ] 정의 1줄이 명확한가
 - [ ] 중복/alias 누락 없나
-- [ ] parents/children 정확한가
-- [ ] 정의 1줄로 명확한가
-- [ ] 누락된 trade-off 없나
+- [ ] 빠뜨린 핵심 개념 없나
 
 ## 8. Approve 시 적용될 변경
 (human-readable mirror of changes.json)
